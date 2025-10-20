@@ -1,0 +1,5 @@
+{
+  "name": "Pro Quiz Generator",
+  "description": "An AI-powered application to generate high-quality, 100-question multiple-choice quizzes on any topic for competitive exams. Quizzes are saved for later review, and questions are crafted for accuracy and relevance.",
+  "requestFramePermissions": []
+}
